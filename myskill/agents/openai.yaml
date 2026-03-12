@@ -1,0 +1,7 @@
+interface:
+  display_name: "MySkill"
+  short_description: "把对话中的长期记忆与可复用工作流沉淀为可去重、可扩展的技能资产"
+  default_prompt: "Use $myskill to save durable memory from this conversation and extract any reusable workflow or principle into the skill's learned skill library."
+
+policy:
+  allow_implicit_invocation: true

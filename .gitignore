@@ -1,0 +1,3 @@
+**/__pycache__/
+*.pyc
+myskill/references/auto_archive_state.json

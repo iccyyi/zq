@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Memory"
+  short_description: "Persist project rules and handoff notes"
+  default_prompt: "Use $session-memory to initialize project memory files, save the current handoff, or restore context from a previous session."
